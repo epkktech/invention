@@ -29,18 +29,17 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Build project for GitHub Pages
-        run: npx vite build
-        env:
-          GITHUB_REPOSITORY: ${{ github.repository }}
-
-      - name: Verify build output
-        run: test -s ./dist/index.html
-
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+
+      - name: Build project for GitHub Pages
+        run: npx vite build --base="${{ steps.pages.outputs.base_path }}/"
+
+      - name: Verify build output
+        run: test -s ./dist/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
