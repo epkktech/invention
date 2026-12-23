@@ -311,7 +311,7 @@ export const BACHELOR_PROGRAM_INFO = {
 };
 
 export const HERO_IMAGE = {
-  url: '/src/assets/images/hero_electrical_lab_1797992551065.jpg',
+  url: './src/assets/images/hero_electrical_lab_1797992551065.jpg',
   alt: 'บรรยากาศการจัดแสดงผลงานโครงงานและนวัตกรรมไฟฟ้ากำลังของนักศึกษาในโถงอาคาร',
 };
 
@@ -323,7 +323,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption:
       'ภาพประกอบบรรยากาศการพัฒนาชุดควบคุมอัตโนมัติและระบบจำหน่ายไฟฟ้าแรงดันต่ำในระดับอาชีวศึกษา',
     category: 'ระบบควบคุมอัตโนมัติ',
-    imageUrl: '/src/assets/images/gallery_control_panel_1797992550738.jpg',
+    imageUrl: './src/assets/images/gallery_control_panel_1797992550738.jpg',
     alt: 'ตู้ควบคุมไฟฟ้า PLC ที่จัดเรียงบัสบาร์ทองแดงและสายไฟอย่างเป็นระเบียบ',
   },
   {
@@ -333,7 +333,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption:
       'ภาพประกอบแนวทางการพัฒนาโครงงานด้านพลังงานทดแทน การวัดค่าทางไฟฟ้า และการบริหารจัดการพลังงานอย่างมีประสิทธิภาพ',
     category: 'พลังงานทดแทน',
-    imageUrl: '/src/assets/images/gallery_solar_inverter_1797992552668.jpg',
+    imageUrl: './src/assets/images/gallery_solar_inverter_1797992552668.jpg',
     alt: 'ชุดทดลองแผงโซลาร์เซลล์และอินเวอร์เตอร์แบบไฮบริดพร้อมเครื่องมือวัดในห้องปฏิบัติการ',
   },
   {
@@ -343,7 +343,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption:
       'ภาพประกอบบรรยากาศการซักถาม แลกเปลี่ยนข้อเสนอแนะเชิงวิศวกรรม และการประเมินชิ้นงานต้นแบบ ณ ลานกิจกรรม',
     category: 'การประเมินผลงาน',
-    imageUrl: '/src/assets/images/gallery_project_review_1797992553633.jpg',
+    imageUrl: './src/assets/images/gallery_project_review_1797992553633.jpg',
     alt: 'อาจารย์แผนกวิชาไฟฟ้ากำลังกำลังพิจารณาและประเมินชิ้นงานต้นแบบของนักศึกษา',
   },
   {
@@ -353,7 +353,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption:
       'ภาพประกอบพื้นที่จัดแสดงโครงงาน สิ่งประดิษฐ์ และนวัตกรรม ณ อาคารปฏิบัติการไฟฟ้ากำลัง',
     category: 'นิทรรศการวิชาการ',
-    imageUrl: '/src/assets/images/hero_electrical_lab_1797992551065.jpg',
+    imageUrl: './src/assets/images/hero_electrical_lab_1797992551065.jpg',
     alt: 'บรรยากาศนักศึกษาเยี่ยมชมนิทรรศการโครงงานไฟฟ้ากำลังภายในโถงจัดแสดง',
   },
 ];
