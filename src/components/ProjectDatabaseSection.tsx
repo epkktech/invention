@@ -92,9 +92,9 @@ export default function ProjectDatabaseSection() {
 
         <div className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
           {hasLiveUrl ? (
-            <div className="relative w-full h-[74vh] min-h-[540px] sm:h-[78vh] lg:h-[82vh] lg:min-h-[680px] bg-slate-50">
+            <div className="relative w-full h-[296vh] min-h-[2160px] sm:h-[312vh] lg:h-[328vh] lg:min-h-[2720px] bg-slate-50">
               {!iframeLoaded && (
-                <div className="absolute inset-0 flex flex-col items-center justify-center bg-slate-50 text-slate-600 gap-3 px-6 text-center z-10 pointer-events-none">
+                <div className="absolute inset-x-0 top-0 h-[50vh] min-h-[320px] flex flex-col items-center justify-center bg-slate-50 text-slate-600 gap-3 px-6 text-center z-10 pointer-events-none">
                   <div className="w-8 h-8 border-2 border-brand-200 border-t-brand-600 rounded-full animate-spin" />
                   <p className="text-sm font-semibold text-brand-950">
                     กำลังเชื่อมต่อฐานข้อมูลโครงงานระดับ {selectedLevel}
