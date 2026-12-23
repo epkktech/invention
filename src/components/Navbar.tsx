@@ -26,7 +26,7 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
       if (e.key === 'Escape') setMobileOpen(false);
     };
     const onResize = () => {
-      if (window.innerWidth >= 1024) setMobileOpen(false);
+      if (window.innerWidth >= 768) setMobileOpen(false);
     };
     window.addEventListener('keydown', onKeyDown);
     window.addEventListener('resize', onResize);
@@ -46,19 +46,19 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4 lg:gap-8">
+    <header className="sticky top-0 z-40 bg-gradient-to-r from-brand-950 via-brand-900 to-brand-700 border-b border-blue-400/30 shadow-md">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-3 lg:gap-6">
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, 'home')}
-          className="font-display text-base sm:text-lg font-bold tracking-tight text-brand-950 whitespace-nowrap shrink-0"
+          className="font-display text-base md:text-[15px] lg:text-lg font-bold tracking-tight text-white hover:text-blue-100 transition-colors whitespace-nowrap shrink-0"
         >
           {SITE_INFO.shortBrand}
         </a>
 
         <nav
           aria-label="เมนูหลัก"
-          className="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium"
+          className="hidden md:flex items-center gap-0.5 lg:gap-1.5 xl:gap-2 text-[16.25px] lg:text-[17.5px] font-medium overflow-x-auto no-scrollbar"
         >
           {NAV_LINKS.map((item) => {
             const isActive = activePage === item.id;
@@ -68,10 +68,10 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
                 href={`#${item.id}`}
                 aria-current={isActive ? 'page' : undefined}
                 onClick={(e) => handleLinkClick(e, item.id)}
-                className={`py-1 border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+                className={`px-2 lg:px-3.5 py-1.5 rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                   isActive
-                    ? 'text-brand-700 border-brand-600 font-semibold'
-                    : 'text-slate-600 border-transparent hover:text-brand-700 hover:border-brand-300'
+                    ? 'bg-white text-brand-950 font-semibold shadow-sm'
+                    : 'text-blue-50/95 hover:text-white hover:bg-white/15'
                 }`}
               >
                 {item.label}
@@ -86,7 +86,7 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
           aria-expanded={mobileOpen}
           aria-controls="responsive-nav-drawer"
           aria-label={mobileOpen ? 'ปิดเมนูนำทาง' : 'เปิดเมนูนำทาง'}
-          className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 transition-colors shrink-0"
+          className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-white bg-white/15 hover:bg-white/25 border border-white/25 transition-colors shrink-0"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -95,8 +95,8 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
       {mobileOpen && (
         <nav
           id="responsive-nav-drawer"
-          aria-label="เมนูมือถือและแท็บเล็ต"
-          className="lg:hidden bg-white border-t border-slate-200 px-4 sm:px-6 py-3 shadow-lg max-h-[calc(100dvh-3.5rem)] overflow-y-auto"
+          aria-label="เมนูมือถือ"
+          className="md:hidden bg-white border-t border-slate-200 px-4 sm:px-6 py-3 shadow-lg max-h-[calc(100dvh-3.5rem)] overflow-y-auto"
         >
           <div className="max-w-7xl mx-auto space-y-1">
             {NAV_LINKS.map((item) => {
