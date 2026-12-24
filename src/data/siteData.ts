@@ -93,7 +93,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับ ปวส.',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbyEdk8kNdYvCAorlutRCPOIcENdtyX9XFX-JW-tid4xwzi2D-uw92PRxm0Uwi-vDwLX/exec',
+      'https://script.google.com/macros/s/AKfycbzkazV9YKjtJXwEQ9OQhyZheryxhNOrbn7It9q_NHkB6Q0C80LAO5P7U_TOx-0CKNPB/exec',
   },
   {
     year: '2569',
@@ -101,7 +101,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับประกาศนียบัตรวิชาชีพ (ปวช.)',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับ ปวช.',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbwrWSMLs3ACNM_hosCCXNO5N7LlXJLVZW9GaMpSyIzfSNkaZzHzK4HVbYi6wrvFK2RI/exec',
+      'https://script.google.com/macros/s/AKfycbwbkF9aqvO5BnUaAIX0Xjjj8t-E7OHZXipuFJ-SYzqVbg4p2ufugzshKG643_hjXo-h/exec',
   },
   {
     year: '2569',
@@ -109,7 +109,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับปริญญาตรี สาขาวิชาเทคโนโลยีไฟฟ้า',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับปริญญาตรี',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbxK_fWPCwkpPqiok6wj5zdggkgHaXPRMA3xoqKeUkACP84A4BuMK73yKyMg6KqKA4VCkg/exec',
+      'https://script.google.com/macros/s/AKfycbwgYdkzIvM0PGXHWw85sQXb_YVAGtJQ_juNDHaDcesLeTO0YMvv03NlS0B3vUfUgRrJxA/exec',
   },
   {
     year: '2568',
