@@ -47,18 +47,24 @@ export default function Navbar({ activePage, onNavigate }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-40 bg-gradient-to-r from-brand-950 via-brand-900 to-brand-700 border-b border-blue-400/30 shadow-md">
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-3 lg:gap-6">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-14 sm:min-h-16 py-2 flex items-center justify-between gap-3 lg:gap-6">
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, 'home')}
-          className="font-display text-base md:text-[15px] lg:text-lg font-bold tracking-tight text-white hover:text-blue-100 transition-colors whitespace-nowrap shrink-0"
+          aria-label={SITE_INFO.shortBrand}
+          className="font-display flex flex-col leading-tight text-white hover:text-blue-100 transition-colors min-w-0 shrink"
         >
-          {SITE_INFO.shortBrand}
+          <span className="text-[12.5px] sm:text-[14px] lg:text-[15.5px] font-bold tracking-tight">
+            ระบบจัดเก็บข้อมูลผลงานนักเรียน นักศึกษา{' '}
+          </span>
+          <span className="text-[11px] sm:text-[12px] lg:text-[13px] font-medium text-blue-100/90 mt-0.5">
+            แผนกช่างไฟฟ้ากำลัง วิทยาลัยเทคนิคขอนแก่น
+          </span>
         </a>
 
         <nav
           aria-label="เมนูหลัก"
-          className="hidden md:flex items-center gap-0.5 lg:gap-1.5 xl:gap-2 text-[16.25px] lg:text-[17.5px] font-medium overflow-x-auto no-scrollbar"
+          className="hidden md:flex items-center gap-0.5 lg:gap-1.5 xl:gap-2 text-[14.5px] lg:text-[16.25px] xl:text-[17.5px] font-medium overflow-x-auto no-scrollbar shrink-0"
         >
           {NAV_LINKS.map((item) => {
             const isActive = activePage === item.id;

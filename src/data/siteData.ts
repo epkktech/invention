@@ -39,7 +39,7 @@ export interface GalleryItem {
 }
 
 export const SITE_INFO = {
-  shortBrand: 'ไฟฟ้ากำลัง · KKTECH',
+  shortBrand: 'ระบบจัดเก็บข้อมูลผลงานนักเรียน นักศึกษา แผนกช่างไฟฟ้ากำลัง วิทยาลัยเทคนิคขอนแก่น',
   title: 'โครงงานนักเรียน นักศึกษา',
   subtitle: 'แผนกวิชาไฟฟ้ากำลัง วิทยาลัยเทคนิคขอนแก่น',
   collegeName: 'วิทยาลัยเทคนิคขอนแก่น',
@@ -93,7 +93,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับ ปวส.',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbwIzLzXg3tijBLGI0sbbrWOLG17g5wxCyDEIMdR3CQA0bkFp7patrlZamIlnBa0Nr0f/exec',
+      'https://script.google.com/macros/s/AKfycbyEdk8kNdYvCAorlutRCPOIcENdtyX9XFX-JW-tid4xwzi2D-uw92PRxm0Uwi-vDwLX/exec',
   },
   {
     year: '2569',
@@ -101,7 +101,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับประกาศนียบัตรวิชาชีพ (ปวช.)',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับ ปวช.',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbwT552bfCrpmL2LiH0eII663Tef7ggrT2-HLJdaLEagUWQWSLZF6W4QWbFC4wJek8ra/exec',
+      'https://script.google.com/macros/s/AKfycbwrWSMLs3ACNM_hosCCXNO5N7LlXJLVZW9GaMpSyIzfSNkaZzHzK4HVbYi6wrvFK2RI/exec',
   },
   {
     year: '2569',
@@ -109,7 +109,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
     levelFull: 'ระดับปริญญาตรี สาขาวิชาเทคโนโลยีไฟฟ้า',
     title: 'รายละเอียดโครงงานปีการศึกษา 2569 · ระดับปริญญาตรี',
     scriptUrl:
-      'https://script.google.com/macros/s/AKfycbzuwDTDrxB29jRdomPOqU20a9_3CfdHFCD7VZdPcSimF_vWdxT5G5FxlHPF9WGquShaAQ/exec',
+      'https://script.google.com/macros/s/AKfycbxK_fWPCwkpPqiok6wj5zdggkgHaXPRMA3xoqKeUkACP84A4BuMK73yKyMg6KqKA4VCkg/exec',
   },
   {
     year: '2568',
