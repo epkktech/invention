@@ -160,7 +160,7 @@ export const PROJECT_DATABASES: DatabaseSource[] = [
 export const ANNOUNCEMENT_EVENT = {
   heading: 'กำหนดการจัดงานนำเสนอโครงงาน สิ่งประดิษฐ์ นวัตกรรม และจัดแสดงผลงานทางวิชาการ',
   subHeading: 'แผนกวิชาช่างไฟฟ้ากำลัง วิทยาลัยเทคนิคขอนแก่น',
-  dateLabel: 'วันพฤหัสบดีที่ 23 มกราคม 2568',
+  dateLabel: 'กำหนดนัดหมายวันจัดงานในช่วงสัปดาห์ที่ 14-15 ของภาคเรียน',
   locationLabel: 'ณ ลานกิจกรรมแผนกช่างไฟฟ้ากำลัง ชั้น 3 อาคาร 6',
   note: 'หมายเหตุ: เวลาอาจเปลี่ยนแปลงตามความเหมาะสม',
   schedule: [
@@ -225,12 +225,12 @@ export const COURSE_INFO = {
 };
 
 export const VOC_COURSE_INFO = {
-  code: '20104-2030',
-  name: 'โครงงานด้านช่างไฟฟ้า 1',
-  nameEn: 'Electrical Project 1',
-  structure: '0-6-2',
-  credits: '2 หน่วยกิต',
-  hoursPerWeek: '6 ชั่วโมง/สัปดาห์ (ทฤษฎี 0 · ปฏิบัติ 6)',
+  code: '20104-2029',
+  name: 'โครงงานด้านช่างไฟฟ้า',
+  nameEn: 'Electrical Project',
+  structure: '0-12-4',
+  credits: '4 หน่วยกิต',
+  hoursPerWeek: '12 ชั่วโมง/สัปดาห์ (ทฤษฎี 0 · ปฏิบัติ 12)',
   level: 'ประกาศนียบัตรวิชาชีพ (ปวช.)',
   major: 'ช่างไฟฟ้า',
   standardRef: '-',

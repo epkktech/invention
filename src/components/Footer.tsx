@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { SITE_INFO } from '../data/siteData';
 import type { PageId } from './Navbar';
+import VisitorStats from './VisitorStats';
 
 interface FooterProps {
   onNavigate?: (page: PageId, scrollTargetId?: string) => void;
@@ -30,6 +31,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               <br />
               {SITE_INFO.venue}
             </p>
+            <VisitorStats />
           </div>
 
           <div className="lg:col-span-4 space-y-3 text-sm">
